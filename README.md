@@ -1,8 +1,31 @@
-# ACH4Q into 1337 Piscine
+        # 1337
 
-I am currently engaged in a comprehensive study of the C programming language, ranging from foundational principles to advanced techniques. This endeavor not only piques my interest but also presents stimulating challenges that foster the development of robust problem-solving skills. I find the pursuit both rewarding and intellectually stimulating. My aim is to solve 1337 days problems
-## Acknowledgements
+        1337 / 42-style piscine and early C coursework
 
- - [here where you can find all days and exams](https://github.com/48d31kh413k/1337-Piscine-42)
- - [my profile](https://github.com/ACH4Q)
- 
+        **Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+        **Program / context:** 1337 / 42-style curriculum  
+        **Default branch:** `main`
+
+        ## Overview
+
+        This repository contains coursework and practice code published for learning and portfolio purposes. It is part of Achaq Mohammed Amine's public GitHub history covering software engineering, systems, and security-related projects.
+
+        ## Repository layout
+
+        - `README.md`
+- `piscine/`
+
+## Build / run
+
+See source files and any Makefiles in project subfolders.
+
+> Exact targets depend on each exercise folder. Prefer the nearest `Makefile` or subject PDF when available.
+
+        ## Notes
+
+        - Some directories are standalone exercises; open the folder you care about first.
+        - Commit history may include early student work — the README is the current professional entry point.
+
+        ## License
+
+        Educational / portfolio use unless a LICENSE file is present in the repository.
